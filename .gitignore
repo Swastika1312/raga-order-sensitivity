@@ -1,0 +1,7 @@
+work/
+cache/
+scratch/
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+paper_figures/out/

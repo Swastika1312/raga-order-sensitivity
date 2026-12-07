@@ -1,0 +1,204 @@
+{
+ "statistical": [
+  {
+   "a": "Harikāmbhōji",
+   "b": "Kāṁbhōji",
+   "js": 0.08,
+   "identical_scale": true
+  },
+  {
+   "a": "Bēgaḍa",
+   "b": "Yadukula kāṁbōji",
+   "js": 0.0811,
+   "identical_scale": false
+  },
+  {
+   "a": "Bhairavi",
+   "b": "Mukhāri",
+   "js": 0.0811,
+   "identical_scale": false
+  },
+  {
+   "a": "Bilahari",
+   "b": "Mōhanaṁ",
+   "js": 0.0897,
+   "identical_scale": true
+  },
+  {
+   "a": "Hussēnī",
+   "b": "Mukhāri",
+   "js": 0.0898,
+   "identical_scale": true
+  },
+  {
+   "a": "Bhairavi",
+   "b": "Hussēnī",
+   "js": 0.1,
+   "identical_scale": false
+  },
+  {
+   "a": "Bēgaḍa",
+   "b": "Bilahari",
+   "js": 0.1023,
+   "identical_scale": false
+  },
+  {
+   "a": "Mōhanaṁ",
+   "b": "Yadukula kāṁbōji",
+   "js": 0.1038,
+   "identical_scale": false
+  },
+  {
+   "a": "Madhyamāvati",
+   "b": "Śrī",
+   "js": 0.1093,
+   "identical_scale": false
+  },
+  {
+   "a": "Sahānā",
+   "b": "Sāma",
+   "js": 0.1107,
+   "identical_scale": true
+  }
+ ],
+ "candidate_allied": [
+  {
+   "a": "Aṭāna",
+   "b": "Bēgaḍa",
+   "js": 0.2435
+  },
+  {
+   "a": "Aṭāna",
+   "b": "Bilahari",
+   "js": 0.2366
+  },
+  {
+   "a": "Bēgaḍa",
+   "b": "Bilahari",
+   "js": 0.1023
+  },
+  {
+   "a": "Harikāmbhōji",
+   "b": "Kamās",
+   "js": 0.1265
+  }
+ ],
+ "identical_12tone_scale": [
+  {
+   "a": "Aṭāna",
+   "b": "Ṣanmukhapriya"
+  },
+  {
+   "a": "Bēgaḍa",
+   "b": "Harikāmbhōji"
+  },
+  {
+   "a": "Bēgaḍa",
+   "b": "Kāṁbhōji"
+  },
+  {
+   "a": "Bhairavi",
+   "b": "Sahānā"
+  },
+  {
+   "a": "Bhairavi",
+   "b": "Sāma"
+  },
+  {
+   "a": "Bilahari",
+   "b": "Kēdāragauḷa"
+  },
+  {
+   "a": "Bilahari",
+   "b": "Mōhanaṁ"
+  },
+  {
+   "a": "Dēvagāndhāri",
+   "b": "Kānaḍa"
+  },
+  {
+   "a": "Dēvagāndhāri",
+   "b": "Kāpi"
+  },
+  {
+   "a": "Dēvagāndhāri",
+   "b": "Madhyamāvati"
+  },
+  {
+   "a": "Dēvagāndhāri",
+   "b": "Sindhubhairavi"
+  },
+  {
+   "a": "Dēvagāndhāri",
+   "b": "Suraṭi"
+  },
+  {
+   "a": "Harikāmbhōji",
+   "b": "Kāṁbhōji"
+  },
+  {
+   "a": "Hussēnī",
+   "b": "Mukhāri"
+  },
+  {
+   "a": "Kānaḍa",
+   "b": "Kāpi"
+  },
+  {
+   "a": "Kānaḍa",
+   "b": "Madhyamāvati"
+  },
+  {
+   "a": "Kānaḍa",
+   "b": "Sindhubhairavi"
+  },
+  {
+   "a": "Kānaḍa",
+   "b": "Suraṭi"
+  },
+  {
+   "a": "Kāpi",
+   "b": "Madhyamāvati"
+  },
+  {
+   "a": "Kāpi",
+   "b": "Sindhubhairavi"
+  },
+  {
+   "a": "Kāpi",
+   "b": "Suraṭi"
+  },
+  {
+   "a": "Karaharapriya",
+   "b": "Yadukula kāṁbōji"
+  },
+  {
+   "a": "Kēdāragauḷa",
+   "b": "Mōhanaṁ"
+  },
+  {
+   "a": "Madhyamāvati",
+   "b": "Sindhubhairavi"
+  },
+  {
+   "a": "Madhyamāvati",
+   "b": "Suraṭi"
+  },
+  {
+   "a": "Rītigauḷa",
+   "b": "Śrīranjani"
+  },
+  {
+   "a": "Sahānā",
+   "b": "Sāma"
+  },
+  {
+   "a": "Sindhubhairavi",
+   "b": "Suraṭi"
+  },
+  {
+   "a": "Śrī",
+   "b": "Tōḍi"
+  }
+ ]
+}

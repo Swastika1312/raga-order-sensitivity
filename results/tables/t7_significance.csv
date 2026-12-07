@@ -1,0 +1,41 @@
+protocol,tradition,architecture,metric,ce,oac,diff,n_pairs,wilcoxon_p,mcnemar_ce_only_correct,mcnemar_oac_only_correct,mcnemar_p
+recording,carnatic,cnnlstm,clip_acc@original,0.7894,0.7348,-0.0545,15,6e-05,,,
+recording,carnatic,cnnlstm,pair_acc_stat@original,0.912,0.9053,-0.0067,15,0.0466,,,
+recording,carnatic,cnnlstm,rec_acc@original,0.9597,0.9458,-0.0139,15,0.03221,,,
+recording,carnatic,cnnlstm,silhouette_hard@original,0.1861,0.1371,-0.049,15,6e-05,,,
+recording,carnatic,cnnlstm,osi@shuffle_5s,0.0305,0.0362,0.0057,15,0.06372,,,
+recording,carnatic,cnnlstm,osi@reverse,0.367,0.377,0.0099,15,0.08325,,,
+recording,carnatic,cnnlstm,conf_drop@splice_other,0.3207,0.2646,-0.0562,15,6e-05,,,
+recording,carnatic,cnnlstm,rec_acc pooled (seed 0),"0.960 [0.944, 0.977]","0.952 [0.933, 0.971]",-0.0083,480,,9.0,5.0,0.42395
+recording,carnatic,cnnlstm,rec_acc pooled (seed 1),"0.965 [0.948, 0.981]","0.946 [0.925, 0.965]",-0.0188,480,,13.0,4.0,0.04904
+recording,carnatic,cnnlstm,rec_acc pooled (seed 2),"0.954 [0.935, 0.973]","0.940 [0.919, 0.960]",-0.0146,480,,14.0,7.0,0.18925
+recording,carnatic,transformer,clip_acc@original,0.7394,0.7045,-0.0349,15,0.04791,,,
+recording,carnatic,transformer,pair_acc_stat@original,0.8856,0.8784,-0.0073,15,0.48871,,,
+recording,carnatic,transformer,rec_acc@original,0.959,0.9458,-0.0132,15,0.14118,,,
+recording,carnatic,transformer,silhouette_hard@original,0.1629,0.1069,-0.056,15,0.00116,,,
+recording,carnatic,transformer,osi@shuffle_5s,0.0231,0.0446,0.0215,15,0.00031,,,
+recording,carnatic,transformer,osi@reverse,0.2913,0.2943,0.0031,15,0.76154,,,
+recording,carnatic,transformer,conf_drop@splice_other,0.3007,0.3095,0.0088,15,0.45428,,,
+recording,carnatic,transformer,rec_acc pooled (seed 0),"0.958 [0.940, 0.975]","0.942 [0.921, 0.960]",-0.0167,480,,12.0,4.0,0.07681
+recording,carnatic,transformer,rec_acc pooled (seed 1),"0.950 [0.929, 0.969]","0.944 [0.923, 0.963]",-0.0062,480,,14.0,11.0,0.69004
+recording,carnatic,transformer,rec_acc pooled (seed 2),"0.969 [0.952, 0.983]","0.952 [0.933, 0.969]",-0.0167,480,,10.0,2.0,0.03857
+recording,hindustani,cnnlstm,clip_acc@original,0.8445,0.8081,-0.0364,15,0.00632,,,
+recording,hindustani,cnnlstm,pair_acc_stat@original,0.9178,0.9014,-0.0165,15,0.00336,,,
+recording,hindustani,cnnlstm,rec_acc@original,0.9767,0.9644,-0.0122,15,0.20981,,,
+recording,hindustani,cnnlstm,silhouette_hard@original,0.3163,0.2413,-0.075,15,0.00043,,,
+recording,hindustani,cnnlstm,osi@shuffle_5s,0.0189,0.0265,0.0075,15,0.03534,,,
+recording,hindustani,cnnlstm,osi@reverse,0.2172,0.2579,0.0407,15,6e-05,,,
+recording,hindustani,cnnlstm,conf_drop@splice_other,0.3427,0.2813,-0.0614,15,6e-05,,,
+recording,hindustani,cnnlstm,rec_acc pooled (seed 0),"0.977 [0.960, 0.993]","0.943 [0.917, 0.970]",-0.0333,300,,13.0,3.0,0.02127
+recording,hindustani,cnnlstm,rec_acc pooled (seed 1),"0.973 [0.953, 0.990]","0.980 [0.963, 0.993]",0.0067,300,,1.0,3.0,0.625
+recording,hindustani,cnnlstm,rec_acc pooled (seed 2),"0.980 [0.963, 0.993]","0.970 [0.947, 0.987]",-0.01,300,,5.0,2.0,0.45312
+recording,hindustani,transformer,clip_acc@original,0.8125,0.7932,-0.0193,12,0.24023,,,
+recording,hindustani,transformer,pair_acc_stat@original,0.8951,0.895,-0.0001,12,0.76465,,,
+recording,hindustani,transformer,rec_acc@original,0.9792,0.9806,0.0014,12,0.97656,,,
+recording,hindustani,transformer,silhouette_hard@original,0.3146,0.2477,-0.0669,12,0.01221,,,
+recording,hindustani,transformer,osi@shuffle_5s,0.0154,0.0222,0.0067,12,0.17627,,,
+recording,hindustani,transformer,osi@reverse,0.1033,0.1031,-0.0002,12,0.62207,,,
+recording,hindustani,transformer,conf_drop@splice_other,0.324,0.3401,0.0161,12,0.51855,,,
+recording,hindustani,transformer,rec_acc pooled (seed 0),"0.971 [0.950, 0.992]","0.983 [0.967, 0.996]",0.0125,240,,2.0,5.0,0.45312
+recording,hindustani,transformer,rec_acc pooled (seed 1),"0.983 [0.963, 0.996]","0.983 [0.963, 0.996]",0.0,240,,3.0,3.0,1.0
+recording,hindustani,transformer,rec_acc pooled (seed 2),"0.983 [0.967, 0.996]","0.975 [0.954, 0.992]",-0.0083,240,,2.0,0.0,0.5

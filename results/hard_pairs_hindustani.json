@@ -1,0 +1,109 @@
+{
+ "statistical": [
+  {
+   "a": "Mārūbihāg",
+   "b": "Yaman kalyāṇ",
+   "js": 0.1288,
+   "identical_scale": false
+  },
+  {
+   "a": "Basant",
+   "b": "Puriyā dhanaśrī",
+   "js": 0.1399,
+   "identical_scale": true
+  },
+  {
+   "a": "Dēś",
+   "b": "Gauḍ malhār",
+   "js": 0.1463,
+   "identical_scale": true
+  },
+  {
+   "a": "Alahaiyā bilāval",
+   "b": "Khamāj",
+   "js": 0.1507,
+   "identical_scale": false
+  },
+  {
+   "a": "Gauḍ malhār",
+   "b": "Khamāj",
+   "js": 0.1514,
+   "identical_scale": false
+  },
+  {
+   "a": "Hamsadhvāni",
+   "b": "Yaman kalyāṇ",
+   "js": 0.1521,
+   "identical_scale": false
+  },
+  {
+   "a": "Alahaiyā bilāval",
+   "b": "Gauḍ malhār",
+   "js": 0.1526,
+   "identical_scale": false
+  },
+  {
+   "a": "Dēś",
+   "b": "Khamāj",
+   "js": 0.1571,
+   "identical_scale": false
+  },
+  {
+   "a": "Bihāg",
+   "b": "Mārūbihāg",
+   "js": 0.1586,
+   "identical_scale": false
+  },
+  {
+   "a": "Bhūp",
+   "b": "Hamsadhvāni",
+   "js": 0.1593,
+   "identical_scale": false
+  }
+ ],
+ "candidate_allied": [
+  {
+   "a": "Puriyā dhanaśrī",
+   "b": "Śrī",
+   "js": 0.2327
+  }
+ ],
+ "identical_12tone_scale": [
+  {
+   "a": "Ābhōgī",
+   "b": "Bāgēśrī"
+  },
+  {
+   "a": "Ābhōgī",
+   "b": "Rāgēśrī"
+  },
+  {
+   "a": "Bāgēśrī",
+   "b": "Rāgēśrī"
+  },
+  {
+   "a": "Basant",
+   "b": "Lalit"
+  },
+  {
+   "a": "Basant",
+   "b": "Puriyā dhanaśrī"
+  },
+  {
+   "a": "Bhūp",
+   "b": "Darbāri"
+  },
+  {
+   "a": "Dēś",
+   "b": "Gauḍ malhār"
+  },
+  {
+   "a": "Lalit",
+   "b": "Puriyā dhanaśrī"
+  },
+  {
+   "a": "Miyān malhār",
+   "b": "Yaman kalyāṇ"
+  }
+ ]
+}

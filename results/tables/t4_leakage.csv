@@ -1,0 +1,7 @@
+tradition,name,artist,random_clip,recording
+carnatic,cnnlstm·ce,0.745 ± 0.066,0.862 ± 0.024,0.783 ± 0.028
+carnatic,cnnlstm·oac,0.749 ± 0.047,0.843 ± 0.022,0.739 ± 0.013
+carnatic,pcd_svm,0.490 ± 0.023,0.634 ± 0.008,0.524 ± 0.013
+hindustani,cnnlstm·ce,,0.945 ± 0.006,0.842 ± 0.029
+hindustani,cnnlstm·oac,,0.920 ± 0.010,0.792 ± 0.035
+hindustani,pcd_svm,,0.822 ± 0.004,0.688 ± 0.030
